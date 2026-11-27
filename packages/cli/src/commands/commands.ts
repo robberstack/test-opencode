@@ -621,6 +621,10 @@ const Root = Spec.make(typeof OPENCODE_CLI_NAME === "string" ? OPENCODE_CLI_NAME
         ),
         service: Flag.Boolean("service").pipe(Flag.withDefault(false)),
         stdio: Flag.Boolean("stdio").pipe(Flag.withDefault(false)),
+        noAuth: Flag.Boolean("no-auth").pipe(
+          Flag.withDescription("Serve without authentication (local development only)"),
+          Flag.withDefault(false),
+        ),
       },
     }),
   ],
